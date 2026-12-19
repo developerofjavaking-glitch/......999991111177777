@@ -1,0 +1,5 @@
+{
+  "name": "Animation Studio",
+  "description": "Code-driven animation studio that turns prompts into 1080x1920 animated videos using built-in and uploaded skill files, with live preview, code editing, and video export.",
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
